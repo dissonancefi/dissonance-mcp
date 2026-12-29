@@ -1,0 +1,49 @@
+{
+  "name": "dissonance-mcp",
+  "version": "0.1.0",
+  "description": "MCP server and CLI for Dissonance.fi cross-venue prediction market spreads, signals, and fee-adjusted arbitrage math",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "dissonance-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "test": "node --test test/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "prediction-markets",
+    "polymarket",
+    "kalshi",
+    "arbitrage",
+    "dissonance"
+  ],
+  "author": "Dissonance.fi <https://dissonance.fi>",
+  "license": "MIT",
+  "homepage": "https://dissonance.fi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dissonancefi/dissonance-mcp.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
