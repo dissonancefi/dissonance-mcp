@@ -1,5 +1,7 @@
 # dissonance-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dissonancefi-dissonance-mcp-b26ec9b0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dissonancefi-dissonance-mcp-b26ec9b0)
+
 Open-source MCP server, CLI, and agent skill for [Dissonance.fi](https://dissonance.fi) — live Kalshi vs Polymarket matched spreads, 11-venue prediction-market map coverage, public signals, and deterministic fee-adjusted arbitrage math.
 
 Five tools work out of the box with **zero auth**. Two optional Pro tools unlock real-time opportunities, bundles, spread anomalies, and EV feeds when `DISSONANCE_API_KEY` is set.
