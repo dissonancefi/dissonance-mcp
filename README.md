@@ -2,7 +2,7 @@
 
 Open-source MCP server, CLI, and agent skill for [Dissonance.fi](https://dissonance.fi) — live Kalshi vs Polymarket matched spreads, 11-venue prediction-market map coverage, public signals, and deterministic fee-adjusted arbitrage math.
 
-Five tools work out of the box with **zero auth**. Two optional Pro tools unlock real-time opportunities, bundles, spread anomalies, and EV feeds when `DISSONANCE_API_KEY` is set.
+The entire [Dissonance.fi](https://dissonance.fi) website (`/markets`, every market page, and `/signals`) is **free with no login**, and five MCP tools work out of the box with **zero auth**. Pro ($2.10/7d, $9/30d, $24/90d in crypto) is for speed & automation: real-time REST API keys (600 req/min), WebSocket feeds, custom real-time alerts, and the two Pro MCP tools (`get_pro_opportunities`, `get_pro_signals`) when `DISSONANCE_API_KEY` is set.
 
 ## Quick Start (1-line install)
 
